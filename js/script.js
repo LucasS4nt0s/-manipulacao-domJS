@@ -134,7 +134,7 @@ console.log("Endereço atual do atributo src: " + srcAtual);
 
 console.log("Atividade 4.2: Troca de Avatar e Acessibilidade")
 
-avatarUsuario.setAttribute('src', 'https://avatars.githubusercontent.com/u/12345678?v=4');
+avatarUsuario.setAttribute('src', 'https://pop.proddigital.com.br/wp-content/uploads/sites/8/2021/07/super-choque.jpg');
 avatarUsuario.setAttribute('alt', 'Foto de perfil de Lucas de Matos dos Santos');
 
 console.log("Atividade 4.3: Portfólio em Nova Aba")
